@@ -15,9 +15,10 @@ export class SyncSessionDto {
   @IsString()
   externalId!: string;
 
+  // Health Connect reports session duration in whole minutes.
   @IsOptional()
   @IsInt()
-  @Min(1)
+  @Min(0)
   durationMinutes?: number;
 
   @IsOptional()
